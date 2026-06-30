@@ -227,4 +227,3 @@ Removing `- 100` restored the correct total of **`$123.24`**.
 
 ---
 
-
