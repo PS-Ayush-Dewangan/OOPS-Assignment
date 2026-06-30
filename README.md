@@ -227,7 +227,4 @@ Removing `- 100` restored the correct total of **`$123.24`**.
 
 ---
 
-## 👤 Author
 
-**Ali Hassan**  
-Python OOP Assignment — Personal Expense Tracker
